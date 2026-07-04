@@ -1,6 +1,6 @@
 # wordreference-python-api
 
-[![Tests](https://github.com/Big-Chungus-Dingus/wordreference-python-api/actions/workflows/tests.yml/badge.svg)](https://github.com/Big-Chungus-Dingus/wordreference-python-api/actions/workflows/tests.yml)
+[![Tests](https://github.com/Adam-Ousse/wordreference-python-api/actions/workflows/tests.yml/badge.svg)](https://github.com/Adam-Ousse/wordreference-python-api/actions/workflows/tests.yml)
 
 A small Python client for fetching translation data from
 [WordReference](https://www.wordreference.com/).
